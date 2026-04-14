@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk.Web">
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework>
@@ -21,9 +21,7 @@
 
   <ItemGroup>
     <Folder Include="Controllers\" />
-    <Folder Include="Models\Entities\" />
     <Folder Include="Models\DTOs\" />
-    <Folder Include="Data\" />
     <Folder Include="Helppers\" />
     <Folder Include="Middleware\" />
     <Folder Include="Repositories\Interfaces\" />
